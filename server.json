@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.altahq/alta",
+  "title": "Alta",
+  "description": "Alta is the AI platform built for go-to-market teams",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.altahq.com",
+  "repository": {
+    "url": "https://github.com/altahq/skills",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/altahq/skills/main/assets/logo.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.altahq.com/mcp"
+    }
+  ]
+}
