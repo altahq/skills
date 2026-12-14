@@ -22,10 +22,10 @@ Alta's MCP server is a hosted remote server. There is nothing to clone, build or
 }
 ```
 
-2. Save the file. The client opens a browser window for the Alta sign-in. Ask the user to sign in and approve access.
+2. Save the file. The server shows that it needs authentication. In Cline, the user clicks **Authenticate** on the `alta` server, which opens the Alta sign-in in the browser. Ask the user to sign in and approve access.
 3. When the sign-in completes, the server's tools appear under `alta`. Ask the user to confirm the server shows as connected.
 
 ## Troubleshooting
 
-- If no sign-in window opens, use the client's authenticate or restart action on the `alta` server.
+- If the server stays disconnected, click **Authenticate** again or restart the `alta` server.
 - If sign-in fails, check that the user has an active Alta account at https://app.altahq.com.
