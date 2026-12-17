@@ -2,7 +2,7 @@
 
 ![Alta](assets/logo.svg)
 
-Run outbound sales campaigns in [Alta](https://www.altahq.com), the AI Revenue Workforce Platform, straight from a conversation with Claude.
+Run outbound sales campaigns in [Alta](https://www.altahq.com), the AI platform built for go-to-market teams, straight from a conversation with Claude.
 
 This plugin pairs the Alta connector, which gives Claude your Alta account's tools, with skills that tell Claude how to use them: which tools to call, in what order, and where to stop and let you decide.
 
@@ -18,6 +18,16 @@ This plugin pairs the Alta connector, which gives Claude your Alta account's too
 1. Install the plugin from the Claude directory, or in Claude Code run `claude --plugin-dir <path-to-this-repo>`.
 2. Connect the Alta connector. On claude.ai and in Cowork, open the plugin's **Connectors** tab and select **Connect**. In Claude Code, run `/mcp` and authenticate the `alta` server.
 3. Sign in with your Alta account in the browser window that opens. You need an active Alta account; the connector acts with your own user's permissions.
+
+### In Cursor
+
+Install the plugin from this repository. Then open the MCP settings, connect the `alta` server and sign in with your Alta account.
+
+### In Kiro
+
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=alta&config=%7B%22url%22%3A%22https%3A%2F%2Fapi.altahq.com%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D)
+
+Select the badge, confirm the server in Kiro and sign in with your Alta account.
 
 ## Using it
 

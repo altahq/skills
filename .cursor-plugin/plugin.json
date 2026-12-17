@@ -1,0 +1,16 @@
+{
+  "name": "alta",
+  "displayName": "Alta",
+  "version": "1.0.0",
+  "description": "Alta is the AI platform built for go-to-market teams - agents that find prospects, qualify leads and book meetings, so your team can focus on closing.",
+  "author": {
+    "name": "Alta",
+    "email": "support@altahq.com"
+  },
+  "homepage": "https://www.altahq.com",
+  "repository": "https://github.com/altahq/skills",
+  "license": "MIT",
+  "keywords": ["sales", "outbound", "prospecting", "campaigns", "sdr", "crm"],
+  "logo": "assets/logo-400.png",
+  "mcpServers": "./mcp_config.json"
+}
