@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "alta": {
+      "url": "https://api.altahq.com/mcp"
+    }
+  }
+}

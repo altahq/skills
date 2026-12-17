@@ -1,0 +1,22 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "alta",
+  "displayName": "Alta",
+  "version": "1.0.0",
+  "description": "Alta is the AI platform built for go-to-market teams - agents that find prospects, qualify leads and book meetings, so your team can focus on closing.",
+  "logo": "assets/logo-antigravity.png",
+  "suggestedPrompts": [
+    "Create a campaign targeting VPs of Sales at US SaaS companies with 50 to 500 employees.",
+    "Build an email and LinkedIn campaign for the audience I uploaded yesterday.",
+    "List my active Alta campaigns."
+  ],
+  "author": {
+    "name": "Alta",
+    "email": "support@altahq.com",
+    "url": "https://www.altahq.com"
+  },
+  "homepage": "https://www.altahq.com",
+  "repository": "https://github.com/altahq/skills",
+  "license": "MIT",
+  "keywords": ["sales", "outbound", "prospecting", "campaigns", "sdr", "crm"]
+}
