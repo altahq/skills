@@ -2,7 +2,7 @@
 
 ![Alta](assets/logo.svg)
 
-Run outbound sales campaigns in [Alta](https://www.altahq.com), the AI Revenue Workforce Platform, straight from a conversation with Claude.
+Run outbound sales campaigns in [Alta](https://www.altahq.com), the AI platform built for go-to-market teams, straight from a conversation with Claude.
 
 This plugin pairs the Alta connector, which gives Claude your Alta account's tools, with skills that tell Claude how to use them: which tools to call, in what order, and where to stop and let you decide.
 
