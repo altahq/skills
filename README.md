@@ -15,7 +15,7 @@ This plugin pairs the Alta connector, which gives Claude your Alta account's too
 
 ## Getting started
 
-1. Install the plugin from the Claude directory, or in Claude Code run `claude --plugin-dir <path-to-this-repo>`.
+1. Install the plugin from the Claude directory. To load it from a local copy of this repository instead, follow [Claude Code's plugin install guide](https://code.claude.com/docs/en/plugins/install).
 2. Connect the Alta connector. On claude.ai and in Cowork, open the plugin's **Connectors** tab and select **Connect**. In Claude Code, run `/mcp` and authenticate the `alta` server.
 3. Sign in with your Alta account in the browser window that opens. You need an active Alta account; the connector acts with your own user's permissions.
 

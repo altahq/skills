@@ -11,6 +11,5 @@
   "repository": "https://github.com/altahq/skills",
   "license": "MIT",
   "keywords": ["sales", "outbound", "prospecting", "campaigns", "sdr", "crm"],
-  "logo": "assets/logo-400.png",
   "mcpServers": "./mcp_config.json"
 }

@@ -17,7 +17,7 @@ You need an active Alta account. The plugin acts with your own user's permission
 
 ## Sign in
 
-1. Install the plugin: `agy plugin install https://github.com/altahq/skills`
+1. Install the plugin from this repository, `https://github.com/altahq/skills`, following Antigravity's plugin install instructions.
 2. Run `/mcp`, select the Alta server, and choose **Authenticate**.
 3. Sign in with your Alta account in the browser window that opens. Alta uses OAuth 2.0 and registers Antigravity automatically, so there is no key or secret to enter.
 
