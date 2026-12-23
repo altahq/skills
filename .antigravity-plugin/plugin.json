@@ -4,6 +4,7 @@
   "displayName": "Alta",
   "version": "1.0.0",
   "description": "Alta is the AI platform built for go-to-market teams - agents that find prospects, qualify leads and book meetings, so your team can focus on closing.",
+  "logo": "assets/logo-400.png",
   "author": {
     "name": "Alta",
     "email": "support@altahq.com",
